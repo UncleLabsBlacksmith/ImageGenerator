@@ -1,4 +1,4 @@
-# OpenRouter Image Generator
+# OpenRouter Image Generator by Uncle Engineer
 
 โปรแกรมสร้างภาพด้วย AI ผ่าน [OpenRouter](https://openrouter.ai) หน้าตาเป็นโปรแกรมเดสก์ท็อป (Tkinter)
 เลือกได้ทุกโมเดลสร้างภาพที่ OpenRouter มี บันทึกภาพลงโฟลเดอร์ให้อัตโนมัติ
@@ -179,3 +179,5 @@ OPENROUTER_API_KEY=sk-or-v1-xxxxxxxxxxxxxxxx
 
 - ค่าใช้จ่ายคิดตามราคาของแต่ละโมเดลบน OpenRouter โดยตรง โปรแกรมนี้ไม่มีค่าใช้จ่ายเพิ่ม
 - ตรวจสอบเงื่อนไขการใช้งานภาพที่สร้างได้จากผู้ให้บริการโมเดลนั้นๆ
+
+อยากเรียนวิชาล้ำๆกับลุง เข้ามา sponsor สมัครเรียนได้ใน https://uncle-engineer.com/
